@@ -1,80 +1,30 @@
-<div align="center">
+<img src="imagens/banner.svg" width="100%" alt="Diogo Alves: Desenvolvimento de Sistemas, back-end e automação">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jheck-lk&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Automação%20%7C%20Back-end&descAlignY=58&descAlign=50"/>
+## Oi, eu sou o Diogo
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&color=a78bfa&center=true&vCenter=true&width=700&lines=Desenvolvedor+Full-Stack+🚀;Focado+em+Back-end+⚙️;Apaixonado+por+Automação+🤖;Sempre+aprendendo+algo+novo+📚;Transformando+café+em+código+☕)](https://git.io/typing-svg)
+Estudo Desenvolvimento de Sistemas e gosto mais do back-end e de automação:
+pegar um processo chato e fazer ele rodar sozinho. Quando dá, também mexo com hardware.
 
----
+### Projeto em destaque: Ignis
 
-### Oi! Sou o Diogo 👋
+Painel de vendas ao vivo para deixar numa TV. Um globo 3D gira na tela e, a cada venda,
+um meteoro cai no lugar de onde ela veio. Funciona com simulador, webhook ou Stripe,
+guarda o histórico com notinha em PDF e exporta para planilha.
+Feito com Electron, React e Three.js.
 
-Full-stack com o coração no back-end. Passo boa parte do tempo construindo automações, resolvendo problemas e aprendendo coisas novas. Gosto de código limpo, soluções simples e de quando as coisas finalmente funcionam.
-
----
-
-<a href="https://github.com/jheck-lk">
-    <img alt="Seguidores" title="Me siga no GitHub"
-        src="https://img.shields.io/github/followers/jheck-lk?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"/>
-</a>
-<a href="https://github.com/jheck-lk?tab=repositories&sort=stargazers">
-    <img alt="Estrelas" title="Total de estrelas"
-        src="https://img.shields.io/github/stars/jheck-lk?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas&logoColor=white"/>
+<a href="https://github.com/jheck-lk/Ignis">
+  <img src="https://raw.githubusercontent.com/jheck-lk/Ignis/main/docs/imagens/demo.gif" width="720" alt="Ignis: globo 3D com um meteoro a cada venda">
 </a>
 
----
+[Ver o código](https://github.com/jheck-lk/Ignis) · [Baixar a versão 0.1.0](https://github.com/jheck-lk/Ignis/releases/latest)
 
-## 🛠️ Linguagens & Ferramentas
+### Outros projetos
 
-<img align="left" alt="Python" title="Python" width="35px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
-<img align="left" alt="JavaScript" title="JavaScript" width="35px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>
-<img align="left" alt="HTML" title="HTML" width="35px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
-<img align="left" alt="C" title="C" width="35px" style="padding-right:10px;" src="https://img.icons8.com/?size=100&id=40670&format=png&color=000000"/>
-<img align="left" alt="Assembly x86" title="Assembly x86" width="35px" style="padding-right:10px;" src="https://img.icons8.com/?size=100&id=mldPmcCMMrFh&format=png&color=000000"/>
-<img align="left" alt="Git" title="Git" width="35px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
+- [agenda-hospital](https://github.com/jheck-lk/agenda-hospital): agenda de consultas que não deixa marcar dois pacientes no mesmo horário do médico. Python, Streamlit e SQLite.
+- [web-scraper-python-resiliente](https://github.com/jheck-lk/web-scraper-python-resiliente): coletor de dados de site que continua rodando quando uma página falha, com logs e exportação em JSON. Python, Requests e BeautifulSoup.
 
-<br/><br/><br/>
+### Com o que eu trabalho
 
----
+Python, TypeScript, JavaScript, React, Electron, Three.js, SQLite, C, Assembly x86 e Git.
 
-## 📊 Estatísticas
-
-<table>
-  <tr>
-    <td>
-      <img 
-        alt="GitHub Streak" 
-        src="https://streak-stats.demolab.com?user=jheck-lk&theme=tokyonight&locale=pt_BR&border_radius=10"
-      />
-    </td>
-    <td>
-      <img 
-        alt="GitHub Stats" 
-        src="https://github-readme-stats-theta-dusky-40.vercel.app/api?username=jheck-lk&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&border_radius=10"
-      />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img 
-        alt="Tecnologias mais usadas" 
-        src="https://github-readme-stats-theta-dusky-40.vercel.app/api/top-langs/?username=jheck-lk&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9&border_radius=10" 
-      />
-    </td>
-  </tr>
-</table>
-
----
-
-## 🌐 Gráfico 3D de Contribuições
-
-![3D Contrib](./profile-3d-contrib/profile-night-rainbow.svg)
-
----
-
-## 💡 Quote do dia
-
-[![readme-quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
-
-</div>
+<img src="imagens/rodape.svg" width="100%" alt="">
